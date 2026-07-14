@@ -1,0 +1,310 @@
+---
+title: "Jevons paradox and the trillion-dollar AI buildout"
+subtitle: "Dylan Patel explains why cheaper AI may drive more compute demand—and how that demand spreads across chips, memory, networking, data centres and power."
+slug: "jevons-paradox-ai-buildout"
+publishedAt: "2026-07-13"
+updatedAt: "2026-07-13"
+category: "AI Infrastructure"
+tags:
+  - AI
+  - Jevons paradox
+  - Semiconductors
+  - Memory
+  - Networking
+  - Data centres
+  - Power
+  - Prediction markets
+featured: true
+draft: false
+readTime: "12 min"
+heroImage: "/images/ai-infrastructure-bottleneck-banner.png"
+heroImageAlt: "Editorial illustration connecting AI accelerator hardware with memory, optical networking, cooling and power infrastructure"
+marketSnapshotAt: "2026-07-13"
+episode:
+  title: "Dylan Patel on AI infrastructure"
+  show: "The Next Big Thing"
+  guest: "Dylan Patel"
+  youtubeUrl: "https://www.youtube.com/watch?v=lHnxU9f-rwc"
+  duration: "66 minutes"
+---
+
+<ThesisBox>
+
+**Cheaper intelligence does not necessarily require less infrastructure. If lower prices make AI useful for many more tasks, total demand for models, chips and power can rise.**
+
+</ThesisBox>
+
+Dylan Patel does not present AI infrastructure as a choice between Nvidia and everything else. Nvidia sits at the centre of the buildout, but an Nvidia system depends on far more than the accelerator itself. It also requires advanced memory, CPUs, networking, cooling, power conversion and electricity.
+
+The episode moves through that physical system, from the models people use to the equipment that keeps a dense data centre running. The common mechanism is demand: better and cheaper models make more work economical, and more work draws on every layer below them.
+
+“Jevons paradox” is our framework for that mechanism. Patel describes the behaviour without making the phrase the organising slogan of the interview.
+
+## Jevons paradox: cheaper AI could mean much more AI
+
+Jevons paradox sounds academic. The idea is simple:
+
+> When something becomes cheaper and more efficient to use, people may use so much more of it that total consumption rises rather than falls.
+
+Imagine one AI task costs **£10**. The price falls to **£1**. A company does not necessarily save £9. It may now run the task 20 times instead of once. Total spending rises from £10 to £20.
+
+The important question is not only how quickly the cost of intelligence falls. It is how strongly demand responds.
+
+Patel’s example comes from inside SemiAnalysis. He says the company moved from giving staff standard paid chatbot access and approving other tools on request to using AI much more intensively after agentic coding tools became useful. Employees did not simply repeat old work at a lower cost. They researched more questions, built internal systems and attempted products that would previously have required much more labour.
+
+<SpeakerClaim>
+
+Patel says SemiAnalysis’s annualised AI spend rose from less than $100,000 to a multi-million-dollar pace within months. When a newer model made existing workflows cheaper, spending fell for roughly a week—then rose again as employees gave the model more ambitious work.
+
+</SpeakerClaim>
+
+<EvidenceNote label="Company example">
+
+Those figures are Patel’s account of a private company, not audited financial disclosures. The useful observation is the behaviour: lower cost per unit did not cap demand because the unit of work kept expanding.
+
+</EvidenceNote>
+
+This is why falling token prices do not settle the infrastructure debate. If an 80% efficiency gain leads to ten times as many tasks, total spending doubles. If it leads to only twice as many tasks, spending falls. The response of usage determines the result.
+
+<JevonsCalculator />
+
+## Why the best model can still be the cheapest
+
+The demand response also depends on what the model is being asked to do. Patel separates two kinds of work.
+
+### Fixed, repeatable tasks
+
+A company might use AI to:
+
+- extract fields from an invoice;
+- check whether a document contains required information;
+- classify support tickets.
+
+Once a model is reliably good enough, additional intelligence may add little. The work is defined, success is easy to test and the company can concentrate on cost per completed task. Cheaper inference is the obvious commercial goal.
+
+### Open-ended agent work
+
+Now give a model a less predictable job:
+
+- research a company;
+- write and debug code;
+- build a financial model;
+- investigate a difficult question;
+- use several tools to complete a task.
+
+For this work, the cheapest token is not necessarily the cheapest result. A weaker model may require five attempts and an hour of human correction. A stronger model may finish the task once, correctly.
+
+Patel explains that SemiAnalysis uses Claude heavily for practical workflows because, in his experience, it can finish many tasks with fewer tokens and less back-and-forth. He also describes OpenAI models as useful for some difficult scientific, mathematical and coding work. The point is not to construct a permanent leaderboard. It is to measure the full cost of reaching a usable result.
+
+<SpeakerClaim>
+
+For open-ended work, Patel’s unit of value is closer to a completed job than a token. A model with a higher posted price can be cheaper if it saves attempts, compute and human supervision.
+
+</SpeakerClaim>
+
+Model quality may continue to support premium pricing even while basic inference becomes cheaper. It can also stimulate infrastructure demand: if a model becomes reliable enough to take on work that was previously impossible, the addressable pool of tasks expands.
+
+## The physical stack behind AI
+
+A useful AI product depends on several connected layers. The exact order is simplified, but the sequence helps show how demand travels through the system:
+
+```text
+USER DEMAND
+↓
+FRONTIER MODELS
+↓
+ACCELERATORS
+↓
+MEMORY
+↓
+CPUs
+↓
+NETWORKING
+↓
+DATA CENTRES
+↓
+POWER
+```
+
+Accelerators do the heavy calculation, but they do not operate alone. TSMC must manufacture advanced chips. Fast memory must keep data near them. CPUs must run the surrounding software. Networks must keep thousands of processors supplied with information. Facilities must distribute electricity and remove heat.
+
+The company examples matter because the economics differ at each layer. Patel contrasts concentrated markets with fragmented ones, products sold under long-term agreements with components exposed to spot pricing, and suppliers that can add capacity quickly with those constrained by years of construction.
+
+That is the more precise version of a “moving bottleneck”: it is an editorial interpretation of a system whose constraints and pricing power can change, not a phrase attributed to Patel and not an argument that Nvidia is unimportant.
+
+<AIInfrastructureMap />
+
+### Accelerators still sit at the centre
+
+Nvidia is central because its accelerators, networking and software form the computational core of many frontier systems. AMD competes in accelerators and server CPUs. Google and Amazon develop custom compute for their own clouds.
+
+But a chip design must still be manufactured. Patel discusses TSMC and ASML while explaining that scarcity alone does not tell an investor how value will be captured. The structure of contracts, the ability to raise prices and the pace of added capacity all matter.
+
+More accelerator deployments can therefore benefit the surrounding stack without weakening Nvidia’s position. This is an expansion of the frame, not a contrarian rejection of the accelerator market.
+
+## What one AI request may actually require
+
+The difference between a chatbot answer and an agent is physical as well as conceptual. An agent may plan, search, run code, inspect its output, call another tool and repeat the loop. Each step recruits additional infrastructure.
+
+<AITaskFlow />
+
+## Memory: longer reasoning changes the workload
+
+Memory holds model weights, context and intermediate work close to the processor. If an accelerator has to wait for data, its theoretical speed is less useful.
+
+Patel’s more specific point is that reasoning and long-horizon agents change the shape of demand. A short chatbot exchange can discard much of its context quickly. An agent working for hours may need to retain a much longer history, revisit earlier steps and manage several branches of work. That can increase demand for fast memory even when the amount of raw computation does not rise in exactly the same proportion.
+
+<SpeakerClaim>
+
+Patel argues that adding accelerators is not sufficient if memory supply cannot keep pace. He also treats memory as a different market from advanced chip manufacturing: capacity, inventory and contract pricing can make shortages flow into prices in different ways.
+
+</SpeakerClaim>
+
+The transcript refers to the concentrated memory market without naming Samsung, SK Hynix or Micron individually. They appear in the visual as related listed-market context, not as companies directly discussed in the episode.
+
+### CPUs: agents need ordinary computing too
+
+GPUs are designed for highly parallel model calculations. An agent also has to do mundane work: compile software, load a website, query a database, run unit tests or operate inside a sandbox. Much of that work runs on conventional processors, or CPUs.
+
+Patel discusses AI companies seeking substantial CPU capacity from Amazon, Google and Microsoft. He compares AMD’s high-core-count server chips with Nvidia’s plan for fewer, faster CPU cores in its integrated systems, noting that different agent workloads can favour different designs. Intel and Arm also appear in the discussion.
+
+There is an important limit to the thesis. Patel says some of today’s CPU demand may be catch-up: a large installed base of AI accelerators now needs more surrounding CPU capacity. Even after that correction, accelerators and memory still account for far more spending in a typical AI system. CPU demand can grow without becoming the largest part of the stack.
+
+## Networking: expensive chips are useless if they cannot communicate
+
+AI clusters contain very large numbers of processors. Training and inference jobs divide work across them, which means the processors must exchange data quickly. A slow link reduces utilisation: expensive compute spends time waiting instead of calculating.
+
+The interview separates three broad approaches:
+
+- **Copper connections** send electrical signals and remain attractive over short distances because they are comparatively cheap and well understood.
+- **Conventional optical links** use light to cover distances and bandwidths that become difficult for copper.
+- **Co-packaged optics** place optical components much closer to the computing or switching silicon. They promise higher density, but are harder to design, manufacture and test at scale.
+
+Patel expects optics to become more important as clusters grow. He is more cautious about timing. In his view, co-packaged optics for scale-up networks is arriving later than some market expectations because manufacturing volumes, yields and chip designs are not ready everywhere.
+
+That delay can extend the relevance of improved copper and conventional optical equipment. Nvidia’s system roadmaps, Marvell and Ciena in optics, and Amphenol in connectors and cables all enter the conversation. Broadcom and Arista are included in the explorer as related listed companies; the transcript does not name them.
+
+<EditorialNote>
+
+There is no single winner across every connection. The choice depends on distance, bandwidth, power, cost and manufacturing readiness. Copper can persist at short range while optical content increases across the system.
+
+</EditorialNote>
+
+## The power problem has three parts
+
+Patel divides data-centre electricity into three separate problems.
+
+### 1. Generation
+
+Generation produces the electricity. New AI facilities require large, continuous supplies, but a power plant cannot be ordered and connected instantly.
+
+Patel discusses gas turbines from GE Vernova, Mitsubishi and Siemens, as well as reciprocating engines adapted for on-site generation. Caterpillar is relevant listed-market context for engines and power systems, but it is not named in the transcript.
+
+### 2. Transmission
+
+Transmission moves electricity from its source to the data centre. A region can have enough theoretical generation and still lack the lines, substations or grid connection needed at the site.
+
+Patel describes delayed connections, regulatory constraints and an Oracle project that encountered problems around permits and a gas pipeline. These frictions help explain the growth of “behind-the-meter” power: generation placed directly beside a facility instead of waiting for the wider grid.
+
+### 3. Conversion
+
+The grid does not deliver electricity in the exact form a processor consumes. Transformers, switchgear, uninterruptible power supplies, batteries and power electronics must convert and smooth it through several stages.
+
+As rack density rises, that conversion chain has to deliver more power in less space while managing heat and reliability. Solving generation alone is therefore not enough. A project can still be constrained by transmission, substations or the equipment that turns incoming power into stable chip-level voltages.
+
+Patel mentions space-based data centres as one speculative end of the range of possible responses. It is a thought experiment about the value of continuous power, not a near-term foundation for the argument.
+
+## Three expectations worth comparing
+
+The most useful prediction markets here do not forecast every component in the stack. They test three assumptions that sit underneath the conversation. All figures are snapshots recorded on **13 July 2026**.
+
+### Nvidia as the world’s largest company
+
+Polymarket priced Nvidia at a **71% implied probability** of ending 2026 as the world’s largest company, with **$4.1 million** in volume at the snapshot.
+
+This reflects how strongly traders associate the AI buildout with Nvidia’s economic importance. It fits the interview’s actual framing: Nvidia can remain central even as its systems create demand for many other suppliers.
+
+### The leading coding model at year-end
+
+Kalshi priced Anthropic at a **63% implied probability** of having the best coding model at the end of 2026, with roughly **$903,000** in volume.
+
+Patel’s model discussion is not separate from the infrastructure argument. Better coding and agent models can stimulate more usage, and more usage creates compute demand. A market view about model quality is therefore also a view about the potential intensity of AI work.
+
+### AGI before 2027
+
+Kalshi priced a declaration that OpenAI had achieved AGI before 2027 at **4.1%**, with roughly **$848,000** in volume.
+
+The comparison is useful because immediate human-level AI is not required for a large commercial buildout. Traders can remain sceptical about near-term AGI while expecting existing systems to become useful enough for companies to spend heavily.
+
+<ArticlePredictionMarkets />
+
+*Prediction-market prices are snapshots of trader expectations, not objective probabilities.*
+
+## Where the argument becomes interesting
+
+The useful tensions are not “Nvidia versus everything else.” They concern how efficiency, quality, infrastructure and valuation interact.
+
+### Efficiency versus total demand
+
+AI becomes cheaper, but total usage may rise faster. Jevons paradox is a possibility, not a guarantee; the result depends on how much new work becomes economical.
+
+### Model commoditisation versus premium quality
+
+Basic inference may become cheap while the strongest models still command premium prices for difficult work. The relevant comparison is the cost of a completed task, including human correction.
+
+### More accelerators versus wider infrastructure constraints
+
+Adding chips can increase demand for memory, CPUs, networking, cooling and power. Yet demand alone does not guarantee that every supplier can raise prices or earn exceptional returns.
+
+### AI enthusiasm versus actual value
+
+Higher token usage and more data centres do not automatically prove that AI creates economic value. The output must eventually increase revenue, reduce meaningful costs or create products people want.
+
+### Strong companies versus strong investments
+
+A company can benefit from AI and still be a poor investment at a valuation that already assumes exceptional growth. Operating importance and prospective return are different questions.
+
+<TensionTable />
+
+## Company explorer
+
+The companies below occupy different layers and have different relationships to the episode. “Mentioned in the conversation” means the name appears in the discussion; it does not mean Patel recommended the security. Other cards are explicitly labelled as related listed companies or additional context.
+
+<CompanyExplorer />
+
+## What could make the thesis wrong
+
+The Jevons mechanism is powerful only when additional usage creates enough value. The argument would weaken if:
+
+- companies cannot turn more model output into useful products, revenue or genuine cost savings;
+- usage grows more slowly than the cost per task falls;
+- models become similar enough that customers stop paying for premium performance;
+- cloud and model companies reduce infrastructure investment materially;
+- memory, networking and power supply expand faster than demand;
+- permitting, grid connections or regulation prevent new capacity from operating;
+- human review remains so expensive that agents fail to automate complete workflows.
+
+The final test is not tokens consumed or data centres built. It is whether AI helps people and companies accomplish more valuable work.
+
+## What I take from the conversation
+
+Patel’s most useful contribution is not a single stock call. It is a way of seeing the AI economy as a connected physical system.
+
+That suggests six questions:
+
+1. What part of the system is currently limiting growth?
+2. Which companies control that constraint?
+3. How quickly can competitors add supply?
+4. Does the company have real pricing power?
+5. Will falling costs increase usage enough to expand the total market?
+6. Is the expected growth already reflected in the valuation?
+
+These questions preserve Nvidia’s central role while forcing the analysis to continue beyond the accelerator. Each useful model call reaches through manufacturing, memory, CPUs, networks, facilities and electricity. Each layer has its own competitive structure and its own limit on value capture.
+
+> **Cheaper intelligence does not necessarily mean a smaller AI economy. It may mean that intelligence becomes cheap enough to be used everywhere.**
+
+## Sources
+
+<SourceList />
+
+*This article is for information and discussion only, not investment advice. Prediction-market prices are dated snapshots, and related assets are included for context rather than as recommendations.*

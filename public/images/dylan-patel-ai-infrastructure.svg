@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">The AI infrastructure chain</title>
+  <desc id="desc">An editorial diagram connecting compute, memory, networks and power as moving bottlenecks.</desc>
+  <rect width="1600" height="900" fill="#d8d4ca"/>
+  <path d="M0 78h1600M0 822h1600" stroke="#171716" stroke-width="2"/>
+  <path d="M78 0v900M1522 0v900" stroke="#171716" stroke-width="2"/>
+  <g fill="none" stroke="#ada89e" stroke-width="1">
+    <path d="M78 224h1444M78 450h1444M78 676h1444"/>
+    <path d="M380 78v744M800 78v744M1220 78v744"/>
+  </g>
+  <g fill="#171716" font-family="Arial, sans-serif">
+    <text x="110" y="135" font-size="22" letter-spacing="5">THE AI INFRASTRUCTURE CHAIN</text>
+    <text x="1490" y="135" font-size="18" text-anchor="end" letter-spacing="3">01 / 04</text>
+  </g>
+  <g transform="translate(124 263)">
+    <rect x="0" y="0" width="326" height="350" fill="#f3efe7" stroke="#171716" stroke-width="2"/>
+    <path d="M54 83h218v184H54zM91 120h144v110H91z" fill="none" stroke="#171716" stroke-width="3"/>
+    <g stroke="#171716" stroke-width="2">
+      <path d="M82 83V56M123 83V56M164 83V56M205 83V56M246 83V56M82 294v-27M123 294v-27M164 294v-27M205 294v-27M246 294v-27"/>
+      <path d="M54 111H27M54 153H27M54 195H27M54 237H27M299 111h-27M299 153h-27M299 195h-27M299 237h-27"/>
+    </g>
+    <circle cx="164" cy="175" r="30" fill="#8f2e24"/>
+    <text x="24" y="329" fill="#171716" font-family="Arial, sans-serif" font-size="18" letter-spacing="3">COMPUTE</text>
+  </g>
+  <g transform="translate(468 335)">
+    <path d="M0 103h112" fill="none" stroke="#8f2e24" stroke-width="4"/>
+    <path d="m93 84 19 19-19 19" fill="none" stroke="#8f2e24" stroke-width="4"/>
+    <text x="56" y="82" text-anchor="middle" fill="#8f2e24" font-family="Arial, sans-serif" font-size="16" letter-spacing="2">PRESSURE</text>
+    <text x="56" y="146" text-anchor="middle" fill="#171716" font-family="Georgia, serif" font-size="17">moves</text>
+  </g>
+  <g transform="translate(596 213)">
+    <rect x="0" y="0" width="324" height="430" fill="#171716"/>
+    <g transform="translate(50 72)" fill="none" stroke="#f3efe7" stroke-width="2">
+      <rect x="0" y="0" width="224" height="44"/><rect x="0" y="66" width="224" height="44"/><rect x="0" y="132" width="224" height="44"/><rect x="0" y="198" width="224" height="44"/>
+      <path d="M25 22h112M25 88h150M25 154h84M25 220h135"/>
+      <circle cx="197" cy="22" r="6" fill="#8f2e24" stroke="none"/><circle cx="197" cy="88" r="6" fill="#8f2e24" stroke="none"/><circle cx="197" cy="154" r="6" fill="#8f2e24" stroke="none"/><circle cx="197" cy="220" r="6" fill="#8f2e24" stroke="none"/>
+    </g>
+    <text x="26" y="400" fill="#f3efe7" font-family="Arial, sans-serif" font-size="18" letter-spacing="3">MEMORY</text>
+  </g>
+  <g transform="translate(940 335)">
+    <path d="M0 103h112" fill="none" stroke="#8f2e24" stroke-width="4"/>
+    <path d="m93 84 19 19-19 19" fill="none" stroke="#8f2e24" stroke-width="4"/>
+    <text x="56" y="82" text-anchor="middle" fill="#8f2e24" font-family="Arial, sans-serif" font-size="16" letter-spacing="2">PRESSURE</text>
+    <text x="56" y="146" text-anchor="middle" fill="#171716" font-family="Georgia, serif" font-size="17">moves</text>
+  </g>
+  <g transform="translate(1068 263)">
+    <rect x="0" y="0" width="408" height="350" fill="#f3efe7" stroke="#171716" stroke-width="2"/>
+    <g fill="none" stroke="#171716" stroke-width="3">
+      <path d="M76 99h90l45 66h96M76 233h90l45-68M307 165l-54-87M307 165l-54 88"/>
+      <circle cx="76" cy="99" r="18" fill="#f3efe7"/><circle cx="76" cy="233" r="18" fill="#f3efe7"/><circle cx="307" cy="165" r="24" fill="#8f2e24" stroke="#8f2e24"/><circle cx="253" cy="78" r="15" fill="#f3efe7"/><circle cx="253" cy="253" r="15" fill="#f3efe7"/>
+    </g>
+    <text x="24" y="329" fill="#171716" font-family="Arial, sans-serif" font-size="18" letter-spacing="3">NETWORK + POWER</text>
+  </g>
+  <g fill="#171716">
+    <text x="110" y="780" font-family="Georgia, serif" font-size="32">Solving one constraint changes where to look next.</text>
+    <text x="1490" y="780" text-anchor="end" font-family="Arial, sans-serif" font-size="18" letter-spacing="3">WHAT I CRAMMED TODAY</text>
+  </g>
+</svg>
